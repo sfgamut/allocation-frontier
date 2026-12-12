@@ -29,11 +29,11 @@ from allocation_frontier import (
     historical_mean,
     max_sharpe,
     min_variance,
+    plotting,
     resampled_frontier,
     run_comparison,
 )
 from allocation_frontier.moments.returns import relative_view
-from allocation_frontier import plotting
 
 FIGDIR = Path(__file__).parent / "figures"
 
