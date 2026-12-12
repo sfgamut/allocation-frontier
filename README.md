@@ -1,5 +1,13 @@
 # allocation-frontier
 
+[![tests](https://github.com/sfgamut/allocation-frontier/actions/workflows/test.yml/badge.svg)](https://github.com/sfgamut/allocation-frontier/actions/workflows/test.yml)
+![Python 3.12+](https://img.shields.io/badge/python-3.12%2B-3776ab)
+[![License: MIT](https://img.shields.io/badge/license-MIT-green)](LICENSE)
+
+> **In English:** a portfolio-optimization library built around one empirical question: *how much of classic Markowitz's out-of-sample failure is estimation error, and how much do robust estimators win back?* It implements sample, Ledoit-Wolf and random-matrix-denoised covariance, historical-mean and Black-Litterman returns, classic and Michaud-resampled frontiers, and a walk-forward backtest with no look-ahead. 43 tests; Ledoit-Wolf is checked against scikit-learn as an oracle.
+
+<p align="center"><img src="notebooks/figures/frontier_classic_vs_resampled.png" alt="Classic vs. resampled efficient frontier" width="70%"></p>
+
 Librería de optimización de portafolios orientada a una sola pregunta empírica: **¿cuánto del fracaso del Markowitz clásico fuera de muestra es error de estimación, y cuánto se recupera con estimadores robustos?** Implementa tres estimadores de covarianza (muestral, shrinkage de Ledoit-Wolf, denoising espectral por teoría de matrices aleatorias), dos estimadores de retorno esperado (media histórica, Black-Litterman), la frontera eficiente clásica y la resampleada de Michaud, y un backtest walk-forward diseñado explícitamente para no fugar información futura.
 
 ## Por qué la covarianza muestral falla fuera de muestra
