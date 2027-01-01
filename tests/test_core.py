@@ -5,13 +5,13 @@ import numpy as np
 import pytest
 
 from allocation_frontier.backtest import walk_forward
-from allocation_frontier.moments.covariance import LedoitWolfShrinkage
 from allocation_frontier.metrics import (
     max_drawdown,
     sharpe_ratio,
     spectral_bet_diagnostics,
     spectral_effective_bets,
 )
+from allocation_frontier.moments.covariance import LedoitWolfShrinkage
 from allocation_frontier.moments.returns import (
     absolute_view,
     black_litterman,

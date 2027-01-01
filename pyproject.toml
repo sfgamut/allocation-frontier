@@ -3,6 +3,9 @@ name = "allocation-frontier"
 version = "0.3.0"
 description = "Optimización de portafolios research-grade: estimadores robustos, Black-Litterman y walk-forward sin lookahead con weight drift y costes pathwise."
 readme = "README.md"
+license = "MIT"
+authors = [{ name = "Samuel Fonseca" }]
+keywords = ["portfolio-optimization", "markowitz", "ledoit-wolf", "random-matrix-theory", "black-litterman", "backtesting"]
 requires-python = ">=3.12"
 dependencies = [
     "numpy>=2.0",
@@ -10,6 +13,9 @@ dependencies = [
     "scipy>=1.13",
     "matplotlib>=3.9",
 ]
+
+[project.urls]
+Repository = "https://github.com/sfgamut/allocation-frontier"
 
 [project.optional-dependencies]
 data = ["yfinance>=0.2"]
